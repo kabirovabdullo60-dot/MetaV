@@ -6,7 +6,91 @@
     <title>Document</title>
     <link rel="stylesheet" href="./src/output.css">
 </head>
-<body>
+<body class="bg-[#1c1c1c]">
+    <header class="text-[white] w-[80%] m-auto max-w-300 flex justify-between items-center text-[13px] mt-5">
+        <div>
+            <h2 class="text-[25px]">MetaV</h2>
+        </div>
+        <div class="lg:hidden">
+            <h2 class="text-[30px]">☰</h2>
+        </div>
+        <div class="flex gap-20 text-[#d2d2d2] hidden lg:flex">
+            <p>Home</p>
+            <p>Resource</p>
+            <p>Pricing</p>
+            <p>About Us</p>
+        </div>
+    </header>
+
+    <div class=" text-white flex items-center w-[80%] m-auto md:justify-between   font-sans mt-10">
+  
+  <div class="max-w-6xl w-full flex flex-col md:flex-row items-center md:gap-12 md:justify-between">
     
+    <div class="w-full md:w-1/2 flex flex-col items-center  order-1 md:order-3 ">
+      
+      <div class="absolute  md:inset-auto flex md:hidden justify-between w-full px-2 pointer-events-none z-20">
+        <div class="absolute left-2 top-16 text-center">
+          <span class="block text-xl font-bold tracking-wide">29K+</span>
+          <span class="text-xs text-gray-400 font-light">Artworks</span>
+        </div>
+        <div class="absolute left-1/2 -translate-x-1/2 top-2 text-center">
+          <span class="block text-xl font-bold tracking-wide">18K+</span>
+          <span class="text-xs text-gray-400 font-light">Artists</span>
+        </div>
+        <div class="absolute right-2 top-10 text-center">
+          <span class="block text-xl font-bold tracking-wide">25K+</span>
+          <span class="text-xs text-gray-400 font-light">Auction</span>
+        </div>
+      </div>
+
+      <div class="hidden md:block absolute top-1/4 left-4 text-white/40 animate-pulse">
+      </div>
+      
+      <img 
+        src="./images/image 2.png" 
+        alt="" 
+        class="h-[300px] sm:h-[380px] md:h-auto w-auto md:w-full max-w-md object-contain "
+      />
+    </div>
+
+    <div class="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left space-y-6 md:space-y-8 order-2 md:order-1">
+      
+      <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold tracking-tight leading-snug md:leading-tight">
+        Explore the future <br class="hidden md:inline" /> of the 
+        <span class="bg-gradient-to-r from-fuchsia-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent block md:inline">Metaverse</span>
+      </h1>
+      
+      <p class="text-sm sm:text-base md:text-lg text-gray-400 max-w-xs sm:max-w-md leading-relaxed">
+        Let's explore and create your experience with metaverse.
+      </p>
+
+      <div class="w-full md:w-auto flex gap-4 pt-2 md:pt-0">
+        <button class="flex-1 md:flex-none bg-gradient-to-r from-fuchsia-600 to-cyan-500 hover:opacity-90 text-white font-medium text-sm md:text-base px-6 md:px-8 py-3 rounded-lg md:rounded-md transition duration-300 shadow-lg shadow-fuchsia-500/20">
+          Get Started
+        </button>
+        <button class="flex-1 md:flex-none border border-purple-500/50 bg-black/40 hover:bg-purple-950/25 text-white font-medium text-sm md:text-base px-6 md:px-8 py-3 rounded-lg md:rounded-md transition duration-300">
+          Explore Now
+        </button>
+      </div>
+
+      <div class="hidden md:flex pt-8 gap-12 border-t border-gray-800/60 w-full">
+        <div>
+          <span class="block text-2xl font-bold">29K+</span>
+          <span class="text-sm text-gray-400 font-light">Artworks</span>
+        </div>
+        <div>
+          <span class="block text-2xl font-bold">18K+</span>
+          <span class="text-sm text-gray-400 font-light">Artists</span>
+        </div>
+        <div>
+          <span class="block text-2xl font-bold">25K+</span>
+          <span class="text-sm text-gray-400 font-light">Auction</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
 </body>
 </html>
